@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Common Bond Cleaning Mistakes Brisbane Tenants Make</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            animation: slideDown 0.8s ease-out;
+        }
+
+        .header h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            color: #2c3e50;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header .subtitle {
+            font-size: 1.2rem;
+            color: #7f8c8d;
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        .mistake-card {
+            background: rgba(255, 255, 255, 0.95);
+            margin: 25px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.6s ease-out both;
+        }
+
+        .mistake-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .mistake-header {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 20px 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mistake-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+
+        .mistake-header:hover::before {
+            left: 100%;
+        }
+
+        .mistake-header h3 {
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .mistake-number {
+            background: rgba(255, 255, 255, 0.2);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .mistake-content {
+            padding: 30px;
+            display: none;
+            animation: slideDown 0.3s ease-out;
+        }
+
+        .mistake-content.active {
+            display: block;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section h4 {
+            color: #e74c3c;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #ecf0f1;
+        }
+
+        .section p, .section li {
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        .section ul {
+            margin-left: 20px;
+        }
+
+        .bonus-card {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            margin: 30px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            animation: fadeInUp 0.6s ease-out both;
+        }
+
+        .bonus-card .mistake-header {
+            background: rgba(0, 0, 0, 0.1);
+        }
+
+        .final-thoughts {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin-top: 30px;
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+        }
+
+        .final-thoughts h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .tip-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease;
+        }
+
+        .tip-item:hover {
+            transform: scale(1.05);
+        }
+
+        .tip-icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .expand-all-btn {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            margin: 20px auto;
+            display: block;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .expand-all-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .mistake-content, .intro, .final-thoughts {
+                padding: 20px;
+            }
+            
+            .mistake-header {
+                padding: 15px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Common Bond Cleaning Mistakes Brisbane Tenants Make</h1>
+            <p class="subtitle">Brisbane Tenants Make and How to Avoid Them</p>
+        </header>
+
+        <div class="intro">
+            <p>Moving out of a rental property in Brisbane comes with one big challenge – bond cleaning. It's not just about tidying up; it's about returning the home in the same condition it was when you first moved in.</p>
+            
+            <p>But here's the truth: many tenants lose part of their bond because of avoidable mistakes. Property managers are detail-oriented, and even small oversights can cost you hundreds of dollars.</p>
+            
+            <p>To help you keep your full bond, let's look at the most common bond cleaning mistakes Brisbane tenants make – and how you can avoid them with the help of <a href="https://bondcleaningbrisbane.pages.dev/
+">bond cleaners in Brisbane</a></p>
+        </div>
+
+        <button class="expand-all-btn" onclick="toggleAll()">Expand All Mistakes</button>
+
+        <div class="mistake-card" style="animation-delay: 0.1s">
+            <div class="mistake-header" onclick="toggleContent(this)">
+                <h3><span class="mistake-number">1</span>Leaving Cleaning Until the Last Minute</h3>
+            </div>
+            <div class="mistake-content">
+                <p>Many tenants underestimate the time it takes to do a proper bond clean. They leave everything until moving day, only to realize the property needs hours (or even days) of deep cleaning.</p>
+                
+                <div class="section">
+                    <h4>Why It's a Problem</h4>
+                    <ul>
+                        <li>Rushed cleaning usually leads to missed spots.</li>
+                        <li>Property managers notice half-done jobs.</li>
+                        <li>Stress levels go through the roof when you're cleaning and moving at the same time.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h4>How to Avoid It</h4>
+                    <p>Start early. Break the job into stages – kitchen one day, bathroom another, and so on. Give yourself at least 2–3 days before the final inspection just for cleaning.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mistake-card" style="animation-delay: 0.2s">
+            <div class="mistake-header" onclick="toggleContent(this)">
+                <h3><span class="mistake-number">2</span>Ignoring the Oven and Kitchen Appliances</h3>
+            </div>
+            <div class="mistake-content">
+                <p>The oven is one of the first places property managers check. Tenants often give it a quick wipe, but that's not enough. Built-up grease, burnt trays, and dirty rangehood filters are bond killers.</p>
+                
+                <div class="section">
+                    <h4>Why It's a Problem</h4>
+                    <ul>
+                        <li>Greasy ovens and stovetops leave a bad impression.</li>
+                        <li>Professional oven cleaning can be expensive if deducted from your bond.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h4>How to Avoid It</h4>
+                    <ul>
+                        <li>Use a proper oven cleaner and let it soak before scrubbing.</li>
+                        <li>Wash trays and racks separately.</li>
+                        <li>Clean the stovetop knobs and rangehood filters.</li>
+                        <li>Don't forget to wipe the splashback behind the stove.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mistake-card" style="animation-delay: 0.3s">
+            <div class="mistake-header" onclick="toggleContent(this)">
+                <h3><span class="mistake-number">3</span>Forgetting Outdoor Areas</h3>
+            </div>
+            <div class="mistake-content">
+                <p>Balconies, patios, garages, and gardens are often overlooked during bond cleaning. Tenants focus only on the inside, but outdoor spaces are just as important.</p>
+                
+                <div class="section">
+                    <h4>Why It's a Problem</h4>
+                    <ul>
+                        <li>Dirty balconies or oil-stained garages stand out during inspections.</li>
+                        <li>Weeds and overgrown gardens make the property look neglected.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h4>How to Avoid It</h4>
+                    <ul>
+                        <li>Sweep balconies and mop tiled areas.</li>
+                        <li>Remove cobwebs and debris.</li>
+                        <li>Clean oil stains from the garage floor.</li>
+                        <li>Mow the lawn, weed the garden, and trim hedges.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mistake-card" style="animation-delay: 0.4s">
+            <div class="mistake-header" onclick="toggleContent(this)">
+                <h3><span class="mistake-number">4</span>Not Cleaning Windows and Tracks</h3>
+            </div>
+            <div class="mistake-content">
+                <p>Windows are easy to miss, especially if you don't open them often. But dirty glass, dusty sills, and clogged tracks are red flags for inspectors.</p>
+                
+                <div class="section">
+                    <h4>Why It's a Problem</h4>
+                    <ul>
+                        <li>Smudged glass makes the property look poorly maintained.</li>
+                        <li>Dust and grime in window tracks show lack of detail.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h4>How to Avoid It</h4>
+                    <ul>
+                        <li>Clean both inside and outside of windows.</li>
+                        <li>Use glass spray for a streak-free finish.</li>
+                        <li>Vacuum and wipe window tracks.</li>
+                        <li>Don't forget sliding doors and balcony windows.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mistake-card" style="animation-delay: 0.5s">
+            <div class="mistake-header" onclick="toggleContent(this)">
+                <h3><span class="mistake-number">5</span>Skipping Carpet Steam Cleaning</h3>
+            </div>
+            <div class="mistake-content">
+                <p>Some tenants vacuum carpets and think that's enough. But in Brisbane, many lease agreements require professional steam cleaning, especially if you had pets.</p>
+                
+                <div class="section">
+                    <h4>Why It's a Problem</h4>
+                    <ul>
+                        <li>Property managers expect a receipt for carpet steam cleaning.</li>
+                        <li>Stains and odours can lead to bond deductions.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h4>How to Avoid It</h4>
+                    <ul>
+                        <li>Check your lease carefully for cleaning conditions.</li>
+                        <li>Hire a professional carpet cleaner if required.</li>
+                        <li>If DIY, rent a carpet cleaning machine from Bunnings or Coles.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mistake-card" style="animation-delay: 0.6s">
+            <div class="mistake-header" onclick="toggleContent(this)">
+                <h3><span class="mistake-number">6</span>Overlooking Small Details</h3>
+            </div>
+            <div class="mistake-content">
+                <p>When you live in a property for a while, you stop noticing things like skirting boards or ceiling fans. But inspectors look closely at these little areas.</p>
+                
+                <div class="section">
+                    <h4>Why It's a Problem</h4>
+                    <ul>
+                        <li>Dust on skirting boards, light fittings, or fans can ruin an otherwise good clean.</li>
+                        <li>Property managers often use checklists that include these details.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h4>How to Avoid It</h4>
+                    <ul>
+                        <li>Wipe skirting boards around every room.</li>
+                        <li>Dust ceiling fans, light fixtures, and blinds.</li>
+                        <li>Clean door handles and switches.</li>
+                        <li>Check behind doors for marks or cobwebs.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mistake-card" style="animation-delay: 0.7s">
+            <div class="mistake-header" onclick="toggleContent(this)">
+                <h3><span class="mistake-number">7</span>Using the Wrong Cleaning Products</h3>
+            </div>
+            <div class="mistake-content">
+                <p>Tenants sometimes use harsh chemicals that damage surfaces, or weak products that don't actually clean.</p>
+                
+                <div class="section">
+                    <h4>Why It's a Problem</h4>
+                    <ul>
+                        <li>Bleach or strong cleaners can stain tiles, damage paint, or leave streaks.</li>
+                        <li>Inadequate cleaning leads to bond deductions.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h4>How to Avoid It</h4>
+                    <ul>
+                        <li>Always test cleaners on a small area first.</li>
+                        <li>Use natural cleaners like vinegar and baking soda where possible.</li>
+                        <li>Follow product instructions carefully.</li>
+                        <li>For tricky stains, research the safest method.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mistake-card" style="animation-delay: 0.8s">
+            <div class="mistake-header" onclick="toggleContent(this)">
+                <h3><span class="mistake-number">8</span>Forgetting the Entry Condition Report</h3>
+            </div>
+            <div class="mistake-content">
+                <p>Many tenants don't bother looking at their entry condition report, which is a big mistake. This document is the standard your bond clean will be judged against.</p>
+                
+                <div class="section">
+                    <h4>Why It's a Problem</h4>
+                    <ul>
+                        <li>You might clean more than necessary, or less than required.</li>
+                        <li>Disputes are harder to resolve without this reference.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h4>How to Avoid It</h4>
+                    <ul>
+                        <li>Review the report before you start cleaning.</li>
+                        <li>Match the property's current condition to what was recorded when you moved in.</li>
+                        <li>Take photos of your clean as evidence.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mistake-card" style="animation-delay: 0.9s">
+            <div class="mistake-header" onclick="toggleContent(this)">
+                <h3><span class="mistake-number">9</span>Not Emptying and Cleaning Cupboards</h3>
+            </div>
+            <div class="mistake-content">
+                <p>It's common for tenants to forget cupboards, wardrobes, and drawers, especially the inside. But property managers always check.</p>
+                
+                <div class="section">
+                    <h4>Why It's a Problem</h4>
+                    <ul>
+                        <li>Dust, crumbs, or leftover items signal poor cleaning.</li>
+                        <li>Food residue in kitchen cupboards attracts pests.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h4>How to Avoid It</h4>
+                    <ul>
+                        <li>Empty every cupboard and drawer.</li>
+                        <li>Wipe shelves inside and out.</li>
+                        <li>Pay attention to handles and edges.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mistake-card" style="animation-delay: 1.0s">
+            <div class="mistake-header" onclick="toggleContent(this)">
+                <h3><span class="mistake-number">10</span>Trying to Do Everything Alone</h3>
+            </div>
+            <div class="mistake-content">
+                <p>Bond cleaning is a big task, and some tenants try to handle it all by themselves. Without help, the process can feel overwhelming and rushed.</p>
+                
+                <div class="section">
+                    <h4>Why It's a Problem</h4>
+                    <ul>
+                        <li>Fatigue leads to missed details.</li>
+                        <li>Large properties take too long for one person.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h4>How to Avoid It</h4>
+                    <ul>
+                        <li>Ask family or friends for help.</li>
+                        <li>Divide tasks room by room.</li>
+                        <li>If short on time, consider hiring professional bond cleaners.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="bonus-card" style="animation-delay: 1.1s">
+            <div class="mistake-header" onclick="toggleContent(this)">
+                <h3><span class="mistake-number">💡</span>Bonus Mistake: Not Hiring Professionals When Needed</h3>
+            </div>
+            <div class="mistake-content">
+                <p>Sometimes, a property is simply too large or too dirty to clean alone. Tenants still try, hoping to save money, but end up losing more from their bond.</p>
+                
+                <div class="section">
+                    <h4>Why It's a Problem</h4>
+                    <ul>
+                        <li>Missed spots, stains, or lack of receipts can cause bond disputes.</li>
+                        <li>Property managers may insist on a professional re-clean.</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h4>How to Avoid It</h4>
+                    <ul>
+                        <li>Be realistic about your time and cleaning ability.</li>
+                        <li>Get quotes from Brisbane bond cleaning services.</li>
+                        <li>Choose one that offers a bond-back guarantee.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="final-thoughts">
+            <h2>Final Thoughts</h2>
+            <p>Bond cleaning in Brisbane doesn't have to be stressful – but it does require planning and attention to detail. Most bond deductions happen not because tenants didn't care, but because they made simple, avoidable mistakes.</p>
+            
+            <div class="tips-grid">
+                <div class="tip-item">
+                    <div class="tip-icon">⏰</div>
+                    <strong>Start early</strong>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon">📋</div>
+                    <strong>Use a proper <a href="https://bond-cleaning-brisbane-checklist.vercel.app/
+">bond cleaning checklist</a></strong>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon">🔍</div>
+                    <strong>Focus on hidden details</strong>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon">📄</div>
+                    <strong>Check your entry report</strong>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-icon">🤝</div>
+                    <strong>Get professional help if needed</strong>
+                </div>
+            </div>
+
+            <p style="margin-top: 30px; text-align: center; font-size: 1.2rem;">If you avoid these mistakes, you'll hand back the keys with confidence – and your bond safely in your pocket.</p>
+        </div>
+    </div>
+
+    <script>
+        function toggleContent(header) {
+            const content = header.nextElementSibling;
+            const isActive = content.classList.contains('active');
+            
+            if (isActive) {
+                content.classList.remove('active');
+                content.style.display = 'none';
+            } else {
+                content.classList.add('active');
+                content.style.display = 'block';
+            }
+        }
+
+        let allExpanded = false;
+
+        function toggleAll() {
+            const contents = document.querySelectorAll('.mistake-content');
+            const button = document.querySelector('.expand-all-btn');
+            
+            if (allExpanded) {
+                contents.forEach(content => {
+                    content.classList.remove('active');
+                    content.style.display = 'none';
+                });
+                button.textContent = 'Expand All Mistakes';
+                allExpanded = false;
+            } else {
+                contents.forEach(content => {
+                    content.classList.add('active');
+                    content.style.display = 'block';
+                });
+                button.textContent = 'Collapse All Mistakes';
+                allExpanded = true;
+            }
+        }
+
+        // Add smooth scroll behavior for better UX
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.mistake-card, .bonus-card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            cards.forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
